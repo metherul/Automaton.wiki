@@ -63,5 +63,15 @@ Entries marked with a `r` are required
 - Sets the colors of controls shown in the setup assistant. Will be deprecated soon. Must be in hex format.
 - `datatype: string`
 
+**r** | `"mod_install_folders"`
+-
+- A list of all mod folders to source mod install metadata from. Note that the lower indexes in the list are installed first.
+- `datatype: List<string>`
+
+**o** | `"contains_setup_assistant"`
+-
+- Indicates whether Automaton will display the setup assistant to the user. If left null, it will default to false.
+- `datatype: bool`
+
 
 
