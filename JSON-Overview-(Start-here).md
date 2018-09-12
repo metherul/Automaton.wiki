@@ -1,37 +1,23 @@
 # Automaton JSON WIKI
 
-#### This WIKI defines the basic function of all JSON elements used within the application, as well as the do's and don'ts of each. Ctrl+F will be your best friend.
+This wiki defines the structure of an Automaton modpack.
 
-#### Below are links to the different sub-modules of the JSON structure which defines the logic of modpacks. Each module will take you to a different WIKI page on the subject.
+### Filetypes
+- Automaton modpacks are in archival format **(.zip, .7z, .rar)** and end with **.auto**.
+- Metadata stored within the modpack are in **.json** format.
+- Content includes image types such as **.png, .jpg**
 
-- Modpack (base)
+### Sample Modpack Structure
+```
+(root) Modpack_Name.auto
 
-- OptionalInstallation
+--> modpack.json // Contains metadata about the modpack itself.
 
-- Mod
+--> {content folder name} // Name can be anything, as long as it's targeted correctly in the modpack.
+--> --> someImage.jpg
+--> --> someOtherImage.png
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+--> {mod folder} // Can have multiple mod folders, as long as they are targeted correctly in the modpack.
+--> --> ModName.json
+--> --> SomeOtherModName.json
+--> --> AnotherMod.json
