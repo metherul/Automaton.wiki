@@ -43,4 +43,25 @@ Entries marked with a `r` are required
 - Makes Automaton download and install Mod Organizer automatically for the user. This value can be overidden during the install process.
 - ```datatype: bool```
 
+**o** | ```"background_color_hex"```
+-
+- Sets the background color of Automaton. Must be in hex format.
+- ```datatype: string```
+
+**o** | ```"font_color_hex"```
+-
+- Sets the font color of Automaton. Must be in hex format.
+- ```datatype: string```
+
+**o** | `"button_color_hex"`
+-
+- Sets the button colors of Automaton. Must be in hex format.
+- `datatype: string`
+
+**o** | `"assistant_control_color"`
+-
+- Sets the colors of controls shown in the setup assistant. Will be deprecated soon. Must be in hex format.
+- `datatype: string`
+- 
+
 
