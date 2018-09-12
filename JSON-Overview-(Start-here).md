@@ -1,11 +1,11 @@
-# Automaton JSON WIKI
+# Automaton Modpack Wiki
 
 This wiki defines the structure of an Automaton modpack.
 
 ### Filetypes
-- Automaton modpacks are in archival format **(.zip, .7z, .rar)** and end with **.auto**.
-- Metadata stored within the modpack are in **.json** format.
-- Content includes image types such as **.png, .jpg**
+- Automaton modpacks are in archival format ```(.zip, .7z, .rar)``` and end with ```.auto```.
+- Metadata stored within the modpack are in ```.json``` format.
+- Content includes image types such as ```.png, .jpg```
 
 ### Sample Modpack Structure
 ```
@@ -21,3 +21,9 @@ This wiki defines the structure of an Automaton modpack.
 --> --> ModName.json
 --> --> SomeOtherModName.json
 --> --> AnotherMod.json
+```
+
+### Specific Wiki Pages
+- Modpack Strucuture (Detailed)
+- Mod Header (```modpack.json```)
+- Mod (```ModName.json, SomeOtherModName.json, AnotherMod.json```)
