@@ -62,6 +62,6 @@ Entries marked with a `r` are required
 -
 - Sets the colors of controls shown in the setup assistant. Will be deprecated soon. Must be in hex format.
 - `datatype: string`
-- 
+
 
 
