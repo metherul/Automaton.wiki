@@ -13,6 +13,11 @@ Entries marked with a `r` are required
 - The name of the modpack. 
 - ```datatype: string```
 
+**o** | ```"modpack_description"```
+-
+- Modpack description to be shown to the user.
+- ```datatype: string```
+
 **o** | ```"modpack_author"```
 -
 - The name of the modpack author. Leave empty to remain anonymous.
@@ -22,3 +27,20 @@ Entries marked with a `r` are required
 -
 - The current modpack version. 
 - ```datatype: string```
+
+**o** | ```modpack_source_url"```
+-
+- The website link to the modpack. 
+- ```datatype: string```
+
+**r** | ```"target_game"```
+-
+- The game to be targeted. For example, Skyrim -> `skyrim`
+- ```datatype: string```
+
+**o** | ```"install_mod_organizer"```
+-
+- Makes Automaton download and install Mod Organizer automatically for the user. This value can be overidden during the install process.
+- ```datatype: bool```
+
+
